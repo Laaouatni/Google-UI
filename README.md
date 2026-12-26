@@ -1,4 +1,5 @@
 # Google Homepage UI Clone
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/Google-UI)
 
 A static front-end recreation of the Google search homepage, built with HTML and CSS. The page reproduces the dark-themed layout, top navigation, centered logo and search bar, search buttons, and footer using local image assets and a small set of responsive CSS rules.
 
